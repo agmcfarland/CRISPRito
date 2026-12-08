@@ -28,7 +28,7 @@ def range_to_site(
 	PAM_alignment = PAM_alignment.replace('N', '-')
 
 	# Update thisExtracting cut regions:
-	allowed_chromosome = [f'chr{i}' for i in range(1,22)]
+	allowed_chromosome = [f'chr{i}' for i in range(1,23)]
 	allowed_chromosome.append('chrY')
 	allowed_chromosome.append('chrX')
 
