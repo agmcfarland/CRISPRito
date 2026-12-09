@@ -26,4 +26,4 @@ def test_rank_sites_1(ranking_inputs):
 				)
 
 			assert mock_to_csv.call_count == 2
-
+			
