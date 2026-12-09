@@ -39,9 +39,12 @@ def process_group(
 	PAM_alignment = PAM_alignment.replace('N', '-')
 
 	# Update thisExtracting cut regions:
-	allowed_chromosome = [f'chr{i}' for i in range(1,22)]
+	allowed_chromosome = [f'chr{i}' for i in range(1,23)]
 	allowed_chromosome.append('chrY')
 	allowed_chromosome.append('chrX')
+
+	print('Allowed chromosomes:')
+	print(allowed_chromosome)
 
 	# Update this variable name
 	df_group_samplesheet = pd.read_csv(group_samplesheet_path) #'/data/CRISPRito/tests/temp/new/1_group_samplesheet.csv')
